@@ -11,6 +11,8 @@ This project demonstrates a 3-agent swarm (Researcher -> Writer -> Editor) coord
 
 It also includes a presentation-grade web dashboard to visualize keyspace, index telemetry, raw JSON, event flow, and process logs in real time.
 
+<img width="3222" height="3802" alt="neurovalkey-demo" src="https://github.com/user-attachments/assets/bbba10e6-5e34-47f4-a744-c2b6dbd4abc3" />
+
 ## Stack
 
 - Runtime: Node.js (CommonJS)
