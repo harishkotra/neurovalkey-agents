@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuroValkey Agents Command Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar panel">
+        <div>
+          <p class="eyebrow">Valkey Nervous System</p>
+          <h1>NeuroValkey Agents</h1>
+        </div>
+        <div class="status-pill" id="run-pill">Idle</div>
+      </header>
+
+      <section class="controls panel">
+        <label for="topic">Research Topic</label>
+        <div class="topic-row">
+          <input id="topic" type="text" value="The impact of Valkey on the open source ecosystem" />
+          <button id="run-btn" class="btn">Launch</button>
+          <button id="stop-btn" class="btn btn-muted">Stop</button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Agent Pipeline</h2>
+          <div class="agents">
+            <div class="agent" id="agent-researcher"><strong>01</strong><span>Researcher</span><em class="state">Waiting</em></div>
+            <div class="agent" id="agent-writer"><strong>02</strong><span>Writer</span><em class="state">Waiting</em></div>
+            <div class="agent" id="agent-editor"><strong>03</strong><span>Editor</span><em class="state">Waiting</em></div>
+          </div>
+          <div class="manifest-status" id="manifest-status">Manifest status: unknown</div>
+        </article>
+
+        <article class="panel">
+          <h2>Valkey Search Index</h2>
+          <dl class="stats" id="index-stats"></dl>
+          <pre class="json" id="index-raw">{}</pre>
+        </article>
+
+        <article class="panel wide">
+          <h2>Keyspace Map (Live)</h2>
+          <table class="keys-table">
+            <thead><tr><th>Key</th><th>Type</th></tr></thead>
+            <tbody id="keys-table-body"></tbody>
+          </table>
+        </article>
+
+        <article class="panel wide">
+          <h2>Vector Fact Records</h2>
+          <ul id="facts" class="facts"></ul>
+        </article>
+
+        <article class="panel">
+          <h2>Manifest JSON</h2>
+          <pre class="json" id="manifest-json">{}</pre>
+        </article>
+
+        <article class="panel">
+          <h2>Draft JSON</h2>
+          <pre class="json" id="draft-json">{}</pre>
+        </article>
+
+        <article class="panel">
+          <h2>Final JSON</h2>
+          <pre class="json" id="final-json">{}</pre>
+        </article>
+
+        <article class="panel">
+          <h2>Editorial Result</h2>
+          <div class="draft" id="draft">No draft yet.</div>
+          <div class="grade" id="grade">Final grade: n/a</div>
+          <div class="feedback" id="feedback">Editor feedback will appear here.</div>
+        </article>
+
+        <article class="panel wide">
+          <h2>Event Timeline</h2>
+          <ul id="events" class="events"></ul>
+        </article>
+
+        <article class="panel wide">
+          <h2>Process Feed</h2>
+          <pre id="logs" class="logs"></pre>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <a href="https://harishkotra.me" target="_blank" rel="noreferrer">Built By Harish Kotra</a>
+        <span> | </span>
+        <a href="https://dailybuild.xyz" target="_blank" rel="noreferrer">Checkout my other builds</a>
+      </footer>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

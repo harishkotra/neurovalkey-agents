@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build/test outputs
+coverage/
+dist/
+build/
+.tmp/
+tmp/
+
+# Runtime artifacts
+*.pid
+*.seed
+
+# Optional local notes
+*.local.md
+
+docs/
+content/
+
+package-lock.json

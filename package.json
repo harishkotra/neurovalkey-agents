@@ -1,0 +1,21 @@
+{
+  "name": "neurovalkey-agents",
+  "version": "1.0.0",
+  "description": "Valkey as the Nervous System for a multi-agent AI swarm demo",
+  "main": "swarm.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node swarm.js",
+    "start:demo": "node swarm.js \"The impact of Valkey on the open source ecosystem\"",
+    "ui": "node ui-server.js",
+    "ui:demo": "node ui-server.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "iovalkey": "latest",
+    "openai": "latest",
+    "ora": "^5.4.1"
+  }
+}
